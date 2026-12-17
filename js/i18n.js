@@ -43,8 +43,9 @@ window.NebulaI18N = (function () {
 
       "repo.eyebrow": "OPEN SOURCE",
       "repo.title": "代码公开，一起打磨",
-      "repo.sub": "Nebula 的核心仓库托管在 GitHub，欢迎提交 Issue 与 Pull Request，或在讨论区分享你的想法。",
+      "repo.sub": "Nebula 的核心仓库托管在 GitHub，欢迎提交 Issue 与 Pull Request，或者点个 Star 支持一下。",
       "repo.btn": "前往 GitHub 仓库",
+      "repo.desc": "已接入我的真实仓库。",
       "repo.stars": "Stars",
       "repo.forks": "Forks",
       "repo.issues": "Issues",
@@ -61,8 +62,11 @@ window.NebulaI18N = (function () {
       "footer.link.features": "功能特性",
       "footer.link.repo": "开源仓库",
       "footer.link.changelog": "更新日志",
+      "footer.link.docs": "使用文档",
       "footer.link.issues": "问题反馈",
       "footer.link.github": "GitHub",
+      "footer.link.wechat": "大学生练手项目",
+      "footer.note": "做着玩儿的大佬不用管我",
       "footer.rights": "保留所有权利。",
       "footer.built": "Flutter 3.50 · Windows 桌面版"
     },
@@ -103,7 +107,7 @@ window.NebulaI18N = (function () {
 
       "repo.eyebrow": "OPEN SOURCE",
       "repo.title": "Open code, shared craft",
-      "repo.sub": "The core repository lives on GitHub. Issues, pull requests and discussions are all welcome.",
+      "repo.sub": "The core repository lives on GitHub. Issues, pull requests and stars are all welcome.",
       "repo.btn": "Go to GitHub",
       "repo.desc": "Placeholder: set owner / repo at the top of js/main.js to connect your real repository.",
       "repo.stars": "Stars",
@@ -124,10 +128,9 @@ window.NebulaI18N = (function () {
       "footer.link.changelog": "Changelog",
       "footer.link.docs": "Documentation",
       "footer.link.issues": "Report an issue",
-      "footer.link.discuss": "Discussions",
       "footer.link.github": "GitHub",
-      "footer.link.wechat": "WeChat",
-      "footer.qr": "Scan to follow",
+      "footer.link.wechat": "Student practice project",
+      "footer.note": "Just for fun, no need to reach out",
       "footer.rights": "All rights reserved.",
       "footer.built": "Flutter 3.50 · Windows desktop"
     }

@@ -78,10 +78,6 @@ var CONFIG = {
     document.querySelectorAll("[data-repo-owner-link]").forEach(function (el) {
       el.setAttribute("href", "https://github.com/" + CONFIG.owner);
     });
-    document.querySelectorAll("[data-email-link]").forEach(function (el) {
-      el.setAttribute("href", "mailto:" + CONFIG.email);
-      el.textContent = CONFIG.email;
-    });
     document.querySelectorAll("[data-repo-owner]").forEach(function (el) {
       el.textContent = CONFIG.owner;
     });
@@ -226,7 +222,6 @@ var CONFIG = {
     heat.innerHTML = "";
     heat.appendChild(fragment);
   }
-
 
   /* ---------- 导航与滚动效果 ---------- */
 
@@ -504,7 +499,6 @@ var CONFIG = {
 
       paint(mode);
       updateMetaColor(resolved);
-      drawQR();
 
       if (persist) store("nebula-theme", mode);
 
@@ -636,7 +630,6 @@ var CONFIG = {
     initGlassSpecular();
 
     buildHeat();
-    drawQR();
 
     loadRepo();
     initLang();

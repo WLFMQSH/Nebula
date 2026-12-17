@@ -1649,7 +1649,7 @@ canvas {
 
 .footer-top {
   display: grid;
-  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1.6fr) auto;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1.6fr);
   gap: 56px;
 }
 
@@ -1684,32 +1684,16 @@ canvas {
   transition: color 0.3s, transform 0.35s var(--ease);
 }
 
+.footer-col .footer-note {
+  display: block;
+  padding: 5px 0;
+  font-size: 12.8px;
+  color: var(--text-dim);
+}
+
 .footer-col a:hover {
   color: var(--text-strong);
   transform: translateX(2px);
-}
-
-.footer-qr {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 11px;
-}
-
-#qrCanvas {
-  width: 108px;
-  height: 108px;
-  padding: 8px;
-  border: 1px solid var(--qr-border);
-  border-radius: 14px;
-  background: var(--qr-bg);
-  transition: background 0.45s var(--ease), border-color 0.45s var(--ease);
-}
-
-.footer-qr span {
-  font-size: 10.5px;
-  letter-spacing: 0.08em;
-  color: var(--text-faint);
 }
 
 .footer-bottom {
@@ -1749,17 +1733,6 @@ canvas {
   .footer-top {
     grid-template-columns: minmax(0, 1.2fr) minmax(0, 1.6fr);
     gap: 44px;
-  }
-
-  .footer-qr {
-    grid-column: 1 / -1;
-    flex-direction: row;
-    align-items: center;
-    gap: 16px;
-  }
-
-  .footer-qr span {
-    font-size: 11px;
   }
 }
 
