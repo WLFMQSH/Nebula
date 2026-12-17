@@ -26,6 +26,7 @@ window.NebulaI18N = (function () {
       "hero.action1.desc": "Windows 10 / 11 · 64 位",
       "hero.action2.title": "GitHub 源码",
       "hero.action2.desc": "开源共建，欢迎 Star 与 PR",
+      "hero.mirror": "国内下载慢？走加速镜像",
       "hero.scroll": "向下滚动",
 
       "features.eyebrow": "CORE FEATURES",
@@ -90,6 +91,7 @@ window.NebulaI18N = (function () {
       "hero.action1.desc": "Windows 10 / 11 · 64-bit",
       "hero.action2.title": "Source on GitHub",
       "hero.action2.desc": "Open source · Stars and PRs welcome",
+      "hero.mirror": "Slow download? Use the mirror",
       "hero.scroll": "Scroll",
 
       "features.eyebrow": "CORE FEATURES",

@@ -7,7 +7,8 @@ var CONFIG = {
   owner: "WLFMQSH",         // GitHub 用户名或组织名
   repo: "Nebula",           // 仓库名
   email: "hi@nebula.app",   // 联系邮箱
-  download: "https://github.com/WLFMQSH/Nebula/releases/download/v1.0.0/Nebula-1.0.0-Setup.exe"  // 下载直链（GitHub Releases）；留空则不跳转
+  download: "https://github.com/WLFMQSH/Nebula/releases/download/v1.0.0/Nebula-1.0.0-Setup.exe",  // 下载直链（GitHub Releases）；留空则不跳转
+  mirror: "https://gh-proxy.com/"  // 国内加速前缀，与 download 拼接；留空则隐藏备用链接
 };
 
 (function () {
@@ -97,6 +98,19 @@ var CONFIG = {
         download.addEventListener("click", function (e) {
           e.preventDefault();
         });
+      }
+    }
+
+    /* 国内加速备用链接：仅在同时配置了 download 与 mirror 时出现 */
+    var mirror = document.querySelector("[data-download-mirror]");
+    if (mirror) {
+      if (CONFIG.download && CONFIG.mirror) {
+        mirror.setAttribute("href", CONFIG.mirror + CONFIG.download);
+        mirror.setAttribute("download", "");
+        mirror.setAttribute("target", "_blank");
+        mirror.setAttribute("rel", "noopener");
+      } else {
+        mirror.style.display = "none";
       }
     }
   }

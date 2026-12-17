@@ -951,6 +951,24 @@ canvas {
   margin-top: 48px;
 }
 
+.hero-mirror {
+  margin-top: 16px;
+  font-size: 12.4px;
+  line-height: 1.5;
+}
+
+.hero-mirror a {
+  color: var(--text-faint);
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 1px;
+  transition: color 0.3s, border-color 0.3s;
+}
+
+.hero-mirror a:hover {
+  color: var(--text-strong);
+  border-color: var(--line-strong);
+}
+
 .action-card.is-disabled {
   cursor: default;
 }
